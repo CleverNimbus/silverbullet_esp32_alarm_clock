@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# ESP-IDF
+esp32/build/
+esp32/sdkconfig.old
+esp32/managed_components/
